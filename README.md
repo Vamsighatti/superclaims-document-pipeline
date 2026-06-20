@@ -111,7 +111,7 @@ curl -X POST http://localhost:8000/api/process \
 
 - FastAPI
 - LangGraph
-- LangChain (Anthropic Claude as the LLM backend)
+- LangChain (Groq / Llama 3.3 70B as the LLM backend)
 - PyMuPDF (PDF text extraction)
 
 ## Project Structure
